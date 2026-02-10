@@ -1,0 +1,20 @@
+INSTRUCTIONS TO ADD RA RAY IMAGES:
+====================================
+
+1. Right-click on each of the 2 images you sent me in the chat
+2. Select "Save image as..." or "Save picture as..."
+3. Save them to this folder:
+   C:\Users\adamw\OneDrive\Desktop\my-webstie\assets\products\
+
+4. Name them EXACTLY:
+   - ra-ray-day.jpg (for the white background/day version)
+   - ra-ray-night.jpg (for the dark background/night version)
+
+5. Make sure they are .jpg files (if they're .png, rename them to .jpg)
+
+6. Once saved, refresh your browser to see them!
+
+
+
+
+

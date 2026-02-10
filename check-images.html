@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Checker</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .check { margin: 20px 0; padding: 10px; border: 2px solid #ccc; }
+    .found { background: #d4edda; border-color: #28a745; }
+    .missing { background: #f8d7da; border-color: #dc3545; }
+    img { max-width: 300px; margin: 10px 0; display: block; }
+  </style>
+</head>
+<body>
+  <h1>RA RAY Image Checker</h1>
+  <div id="day-check" class="check">
+    <h3>Day Image: assets/products/ra-ray-day.jpg</h3>
+    <img id="day-img" src="assets/products/ra-ray-day.jpg" alt="Day image" onerror="this.parentElement.classList.add('missing'); this.parentElement.innerHTML += '<p style=color:red>❌ Image not found!</p>';" onload="this.parentElement.classList.add('found'); this.parentElement.innerHTML += '<p style=color:green>✅ Image found and loaded!</p>';">
+  </div>
+  <div id="night-check" class="check">
+    <h3>Night Image: assets/products/ra-ray-night.jpg</h3>
+    <img id="night-img" src="assets/products/ra-ray-night.jpg" alt="Night image" onerror="this.parentElement.classList.add('missing'); this.parentElement.innerHTML += '<p style=color:red>❌ Image not found!</p>';" onload="this.parentElement.classList.add('found'); this.parentElement.innerHTML += '<p style=color:green>✅ Image found and loaded!</p>';">
+  </div>
+  <p><strong>Instructions:</strong> Make sure both image files are in the <code>assets/products/</code> folder with the exact names shown above.</p>
+</body>
+</html>
+
+
+
+
+

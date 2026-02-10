@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop FURnature</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/mai-amer-logo-black-transparent-512.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="brand-theme page-shop">
+  <div class="loader" data-loader>
+    <img src="assets/images/mai-amer-logo-black-transparent-512.png" alt="Mai Amer logo">
+    <p>FURnature</p>
+  </div>
+  <div class="site-shell">
+    <header class="nav-shell" id="site-nav">
+      <a class="brand" href="index.html">
+        <img src="assets/images/mai-amer-logo-white-transparent-512.png" alt="Mai Amer logo" class="brand__logo brand__logo--mai">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="shop.html">Shop</a>
+        <a href="product.html">Product</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-social">
+        <a href="https://www.instagram.com/furnature.eg?igsh=OHg0ZHpnaHJkdmpm&utm_source=qr" target="_blank" rel="noreferrer">
+          <img src="assets/icons/instagram.svg" alt="Instagram">
+        </a>
+        <a href="https://www.facebook.com/share/1GwGgFVbRT/?mibextid=wwXIfr" target="_blank" rel="noreferrer">
+          <img src="assets/icons/facebook.svg" alt="Facebook">
+        </a>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="hero hero--sub reveal">
+        <div>
+          <p class="eyebrow">Catalog</p>
+          <h1>Outdoor · Indoor · Stone · Ceramic</h1>
+          <p>Curate natural furniture for terraces, courtyards, and calm interiors.</p>
+        </div>
+      </section>
+
+      <section class="section section--shop reveal">
+        <div class="shop-controls">
+          <div>
+            <p class="filter-label">Material</p>
+            <div class="filter-group" data-filter-group="material">
+              <button class="filter-btn active" data-filter-value="all">All</button>
+              <button class="filter-btn" data-filter-value="wood">Wood</button>
+              <button class="filter-btn" data-filter-value="stone">Stone</button>
+              <button class="filter-btn" data-filter-value="ceramic">Ceramic</button>
+            </div>
+          </div>
+          <div>
+            <p class="filter-label">Usage</p>
+            <div class="filter-group" data-filter-group="usage">
+              <button class="filter-btn active" data-filter-value="all">All</button>
+              <button class="filter-btn" data-filter-value="outdoor">Outdoor</button>
+              <button class="filter-btn" data-filter-value="indoor">Indoor</button>
+            </div>
+          </div>
+          <label class="sort-label">
+            Sort by
+            <select data-sort>
+              <option value="newest">Newest</option>
+              <option value="low-high">Price · Low to High</option>
+              <option value="high-low">Price · High to Low</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="shop-sand">
+        <div class="product-grid" data-product-grid>
+            <article class="product-card" data-material="stone" data-usage="outdoor" data-price="1500" data-newest="6" style="cursor: pointer;" onclick="window.location.href='ra-ray.html'">
+              <img src="assets/products/ra-ray-night.jpg" alt="RA RAY outdoor floor lamp">
+            <div>
+                <h3>RA RAY</h3>
+                <p>€1500</p>
+            </div>
+          </article>
+
+            <article class="product-card" data-material="stone" data-usage="outdoor" data-price="1000" data-newest="5" style="cursor: pointer;" onclick="window.location.href='terra-table.html'">
+              <img src="assets/products/terra-table-1.jpg" alt="Terra Table outdoor side table">
+            <div>
+                <h3>Terra Table</h3>
+                <p>€1000</p>
+            </div>
+          </article>
+
+            <article class="product-card" data-material="stone" data-usage="outdoor" data-price="750" data-newest="4" style="cursor: pointer;" onclick="window.location.href='sahraa-table.html'">
+              <img src="assets/products/sahraa-table-main.jpg" alt="Sahraa Table side table">
+            <div>
+                <h3>Sahraa Table</h3>
+                <p>€750</p>
+            </div>
+          </article>
+
+            <article class="product-card" data-material="stone" data-usage="outdoor" data-price="1500" data-newest="3" style="cursor: pointer;" onclick="window.location.href='sahraa-coffee-table.html'">
+              <img src="assets/products/cofeetablemain.jpeg" alt="Coffee Table outdoor coffee table">
+            <div>
+                <h3>Coffee Table</h3>
+                <p>€1500</p>
+            </div>
+          </article>
+
+            <article class="product-card" data-material="wood" data-usage="outdoor" data-price="900" data-newest="2" style="cursor: pointer;" onclick="window.location.href='khaya-table.html'">
+              <img src="assets/products/khaya-table-main.jpg" alt="Khaya Table outdoor side table">
+            <div>
+                <h3>Khaya Table</h3>
+                <p>€900</p>
+            </div>
+          </article>
+
+            <article class="product-card" data-material="stone" data-usage="outdoor" data-price="1000" data-newest="1" style="cursor: pointer;" onclick="window.location.href='ivory-shell-table.html'">
+              <img src="assets/products/ivory-shell-table-main.jpg" alt="Ivory Shell Table outdoor side table">
+            <div>
+                <h3>Ivory Shell Table</h3>
+                <p>€1000</p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__brand">
+        <img class="logo--mai" src="assets/images/mai-amer-logo-white-transparent-512.png" alt="Mai Amer logo">
+        <p>Premium natural furniture crafted from wood, stone, and ceramic. 70% Egyptian materials.</p>
+      </div>
+      <div class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="product.html">Product</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer__social">
+        <div class="social-icons">
+          <a href="https://www.instagram.com/furnature.eg?igsh=OHg0ZHpnaHJkdmpm&utm_source=qr" target="_blank" rel="noreferrer">
+            <img src="assets/icons/instagram.svg" alt="Instagram">
+          </a>
+            <a href="https://www.facebook.com/share/1GwGgFVbRT/?mibextid=wwXIfr" target="_blank" rel="noreferrer">
+            <img src="assets/icons/facebook.svg" alt="Facebook">
+          </a>
+        </div>
+        <div class="qr-grid">
+          <div>
+            <img data-qr data-src="assets/qr/instagram.png" alt="Instagram QR" loading="lazy">
+            <p>Scan Instagram</p>
+          </div>
+          <div>
+            <img data-qr data-src="assets/qr/facebook.png" alt="Facebook QR" loading="lazy">
+            <p>Scan Facebook</p>
+          </div>
+        </div>
+      </div>
+      <span class="footer__copy">© <span id="year"></span> mai amer</span>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
